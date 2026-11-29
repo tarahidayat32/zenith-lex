@@ -1,2 +1,5 @@
 # zenith-lex
-Lightweight Scala utilities and helpers (zenith-lex)
+
+Lightweight `Scala` utilities maintained by @tarahidayat32.
+
+- Focus: APIs, queues, and the retries that make them survive.
